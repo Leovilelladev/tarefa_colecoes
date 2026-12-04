@@ -11,20 +11,22 @@ As duas partes devem usar `split` e permanecer no mesmo projeto.
 
 ## Execução
 
-Compile as classes:
+Compile a classe:
 
 ```bash
-javac -d out src/Parte1.java src/Parte2.java
+javac -d out src/TarefaColecoes.java
 ```
 
-Execute a primeira parte informando nomes separados por vírgula:
+Execute a ordenação de nomes informando o modo `nomes` e, depois, os nomes separados por vírgula:
 
 ```bash
-java -cp out Parte1
+java -cp out TarefaColecoes nomes
 ```
 
-Execute a segunda parte informando registros no formato `nome-sexo`:
+Execute a separação por sexo informando o modo `grupos` e, depois, os registros no formato `nome-sexo`:
 
 ```bash
-java -cp out Parte2
+java -cp out TarefaColecoes grupos
 ```
+
+Sem argumento, o programa apresenta um menu para escolher a tarefa.
